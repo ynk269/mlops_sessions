@@ -6,13 +6,7 @@ def subtract(a,b):
 
 
 def multiply(a,b):
-    return a * b
-
-def divide(a,b):
-    if b == 0:
-        raise ValueError("Cannot divide by zero.")
-    return a / b
-
-
-a=int(input("Enter first number: "))
-b=int(input("Enter second number: "))
+    if a == 0 or b == 0:
+        return 0
+    else:
+        return a * b
